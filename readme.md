@@ -6,8 +6,8 @@
 
 <h3 align="center">
   <span style="color:#6366f1;">🚀 DevOps Engineer</span> |
-  ☁️ Cloud Computing
-  Intern in Cloudblitz
+  ☁️ Cloud Computing |
+   Intern in Cloudblitz
 </h3>
 
 
