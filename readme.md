@@ -5,8 +5,9 @@
 </h1>
 
 <h3 align="center">
-  <span style="color:#6366f1;">🚀 Aspiring DevOps Engineer</span> |
+  <span style="color:#6366f1;">🚀 DevOps Engineer</span> |
   ☁️ Cloud Computing
+  Intern in Cloudblitz
 </h3>
 
 
