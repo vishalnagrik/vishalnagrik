@@ -29,7 +29,7 @@
 
 <h2>💫 About Me</h2>
 
-* 🌱 Currently learning <strong>DevOps and AWS Cloud</strong>
+* 🌱 <strong>DevOps and AWS Cloud</strong>
 * ☁️ Exploring cloud infrastructure with Amazon Web Services
 * 🐧 Practicing Linux commands and shell scripting
 * 🔧 Learning version control using Git and GitHub
